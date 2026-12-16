@@ -1,0 +1,5 @@
+timing	group	targets	missed	reported_mean_s	capped_s	any_miss	later_report	E2	E2_reported	E2_once_or_more	E2_twice_or_more
+aligned	D	35	13	9.421072818181818	13.350388628571427	7	5	20	11	6	4
+aligned	C	25	2	6.8568929565217385	7.908341520000001	2	1	1	1	1	0
+with_late_MONDE	D	35	12	9.880613419565217	13.35011739	7	6	20	12	6	5
+with_late_MONDE	C	25	2	6.8568929565217385	7.908341520000001	2	1	1	1	1	0

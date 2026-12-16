@@ -1,0 +1,4 @@
+onset	duration	participant_id	run	position	word	n_presses	first_press_s	wait_s	journal_press_count	journal_first_press_s
+0.948326	20	sub-3662BC0510	1	1	POIGNE	1	11.650493	11.650493	1	11.65049278
+20.948326	20	sub-3662BC0510	1	2	DORMIR	0	n/a	20	0	n/a
+40.948326	20	sub-3662BC0510	1	3	GARE	1	7.153111	7.153111	1	7.153111092

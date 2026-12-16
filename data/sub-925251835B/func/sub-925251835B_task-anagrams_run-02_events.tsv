@@ -1,0 +1,4 @@
+onset	duration	participant_id	run	position	word	n_presses	first_press_s	wait_s	journal_press_count	journal_first_press_s
+4.0	20	sub-925251835B	2	1	GERME	1	16.592785	16.592785	1	16.59278536
+24.0	20	sub-925251835B	2	2	ECLAIRER	0	n/a	20	0	n/a
+44.0	20	sub-925251835B	2	3	BEAU	1	6.266651	6.266651	1	6.266650677

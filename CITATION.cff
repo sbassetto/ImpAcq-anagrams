@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Cite this research package and identify the exact revision used."
+title: "Does repeated exposure to unsuccessful problem-solving situations alter subsequent cognitive performance and regional neural responses?"
+type: software
+version: "8.9f"
+authors:
+  - family-names: Lechat
+    given-names: Pierre
+  - family-names: Alonso-Ortiz
+    given-names: Eva
+  - family-names: Bassetto
+    given-names: Jean-Samuel

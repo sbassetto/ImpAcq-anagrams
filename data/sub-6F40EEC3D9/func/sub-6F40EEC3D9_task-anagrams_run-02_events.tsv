@@ -1,0 +1,4 @@
+onset	duration	participant_id	run	position	word	n_presses	first_press_s	wait_s	journal_press_count	journal_first_press_s
+4.0	20	sub-6F40EEC3D9	2	1	PURE	1	6.182822	6.182822	1	6.182822466
+24.0	20	sub-6F40EEC3D9	2	2	OPERA	1	3.07849	3.07849	1	3.07848978
+44.0	20	sub-6F40EEC3D9	2	3	BEAU	1	2.025596	2.025596	1	2.025596142

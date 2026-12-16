@@ -1,0 +1,16 @@
+{
+  "Columns": [
+    "eda",
+    "trigger"
+  ],
+  "SamplingFrequency": 10000.0,
+  "StartTime": -0.0001,
+  "eda": {
+    "Units": "uS",
+    "Description": "Skin conductance on the archived channel time base"
+  },
+  "trigger": {
+    "Units": "V",
+    "Description": "Scanner trigger, rising edge above 2.5 V"
+  }
+}

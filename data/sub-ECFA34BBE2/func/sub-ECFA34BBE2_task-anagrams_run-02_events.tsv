@@ -1,0 +1,4 @@
+onset	duration	participant_id	run	position	word	n_presses	first_press_s	wait_s	journal_press_count	journal_first_press_s
+4.0	20	sub-ECFA34BBE2	2	1	GERME	1	14.728044	14.728044	1	14.72804356
+24.0	20	sub-ECFA34BBE2	2	2	ECLAIRER	0	n/a	20	0	n/a
+44.0	20	sub-ECFA34BBE2	2	3	BEAU	2	3.851984	3.851984	2	3.851984262

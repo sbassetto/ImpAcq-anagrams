@@ -1,0 +1,4 @@
+onset	duration	participant_id	run	position	word	n_presses	first_press_s	wait_s	journal_press_count	journal_first_press_s
+4.0	20	sub-B1F6D86C59	3	1	DIETE	1	4.905817	4.905817	1	4.905816555
+24.0	20	sub-B1F6D86C59	3	2	DIGUE	1	11.019486	11.019486	1	11.01948619
+44.0	20	sub-B1F6D86C59	3	3	RECENT	1	6.878799	6.878799	1	6.878798962

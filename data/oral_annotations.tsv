@@ -1,0 +1,10 @@
+participant_id	run	position	word	annotation
+sub-3662BC0510	2	1	GERME	merge_not_credited
+sub-8BAE75140F	2	1	GERME	merge_not_credited
+sub-925251835B	1	3	GARE	credited_without_press
+sub-925251835B	2	1	GERME	merge_not_credited
+sub-B1F6D86C59	5	3	SECRET	forgotten_after_press
+sub-D098BC0E0A	4	3	DESIR	forgotten_after_press
+sub-ECFA34BBE2	1	3	GARE	credited_without_press
+sub-ECFA34BBE2	3	3	RECENT	credited_without_press
+sub-FCE1310BC8	2	1	GERME	merge_not_credited

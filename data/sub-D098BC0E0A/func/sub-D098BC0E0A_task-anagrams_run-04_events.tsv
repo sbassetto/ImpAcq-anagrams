@@ -1,0 +1,4 @@
+onset	duration	participant_id	run	position	word	n_presses	first_press_s	wait_s	journal_press_count	journal_first_press_s
+4.0	20	sub-D098BC0E0A	4	1	SPORE	1	15.27759	15.27759	1	15.27759027
+24.0	20	sub-D098BC0E0A	4	2	MARCHE	1	16.944648	16.944648	1	16.94464827
+44.0	20	sub-D098BC0E0A	4	3	DESIR	1	8.569517	8.569517	1	8.569516897

@@ -1,0 +1,17 @@
+region	label	atlas_voxels
+ACC	Anterior cingulate	2592
+PCC	Posterior cingulate	2412
+vmPFC_FMC	Frontal medial cortex	976
+subcallosal	Subcallosal cortex	1142
+insula	Insula	2341
+DRN	Dorsal raphe	38
+Left_Caudate	L caudate	487
+Right_Caudate	R caudate	511
+Left_Accumbens	L accumbens	89
+Right_Accumbens	R accumbens	84
+Left_Amygdala	L amygdala	306
+Right_Amygdala	R amygdala	366
+Hippocampe_G	L hippocampus	691
+Hippocampe_D	R hippocampus	700
+Frontal_inf_G_operculaire	L inferior frontal, opercular	729
+Frontal_inf_G_triangulaire	L inferior frontal, triangular	607

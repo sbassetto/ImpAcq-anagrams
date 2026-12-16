@@ -1,0 +1,14 @@
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+.venv/
+results/
+*.dcm
+*.ima
+*.acq
+*.xls*
+*.tar.gz
+*.zip
+*.log
+.env

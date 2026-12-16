@@ -1,0 +1,11 @@
+run	word	no_alternative_in_index	example	index_url
+1	POIGNE	0	PIGEON	https://1mot.net/poigne
+1	DORMIR	*	n/a	https://1mot.net/dormir
+2	GERME	*	n/a	https://1mot.net/germe
+2	ECLAIRER	*	n/a	https://1mot.net/eclairer
+3	EMPRUNTE	0	PUREMENT	https://1mot.net/emprunte
+3	IMAGINER	0	MIGRAINE	https://1mot.net/imaginer
+4	MENTON	*	n/a	https://1mot.net/menton
+4	SAGESSE	*	n/a	https://1mot.net/sagesse
+5	DECIBEL	*	n/a	https://1mot.net/decibel
+5	VANITE	0	NATIVE	https://1mot.net/vanite

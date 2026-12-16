@@ -1,0 +1,4 @@
+onset	duration	participant_id	run	position	word	n_presses	first_press_s	wait_s	journal_press_count	journal_first_press_s
+4.0	20	sub-B96334E530	5	1	DECIBEL	0	n/a	20	0	n/a
+24.0	20	sub-B96334E530	5	2	VANITE	1	6.35077	6.35077	1	6.350769758
+44.0	20	sub-B96334E530	5	3	MONDE	0	n/a	20	0	n/a

@@ -1,0 +1,4 @@
+onset	duration	participant_id	run	position	word	n_presses	first_press_s	wait_s	journal_press_count	journal_first_press_s
+4.0	20	sub-FCE1310BC8	3	1	EMPRUNTE	0	n/a	20	0	n/a
+24.0	20	sub-FCE1310BC8	3	2	IMAGINER	0	n/a	20	0	n/a
+44.0	20	sub-FCE1310BC8	3	3	RECENT	1	17.809107	17.809107	1	17.80910659

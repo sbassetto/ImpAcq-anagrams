@@ -1,0 +1,4 @@
+onset	duration	participant_id	run	position	word	n_presses	first_press_s	wait_s	journal_press_count	journal_first_press_s
+0.948201	20	sub-D098BC0E0A	1	1	DEMON	3	2.583261	2.583261	3	2.583261193
+20.948201	20	sub-D098BC0E0A	1	2	POULE	2	2.286906	2.286906	2	2.286905945
+40.948201	20	sub-D098BC0E0A	1	3	GARE	2	3.490307	3.490307	2	3.490307034

@@ -1,0 +1,4 @@
+onset	duration	participant_id	run	position	word	n_presses	first_press_s	wait_s	journal_press_count	journal_first_press_s
+4.0	20	sub-D098BC0E0A	5	1	OSER	1	2.76388	2.76388	1	2.763879538
+24.0	20	sub-D098BC0E0A	5	2	MAIS	1	5.150194	5.150194	1	5.15019393
+44.0	20	sub-D098BC0E0A	5	3	SECRET	1	15.567109	15.567109	1	15.56710911
